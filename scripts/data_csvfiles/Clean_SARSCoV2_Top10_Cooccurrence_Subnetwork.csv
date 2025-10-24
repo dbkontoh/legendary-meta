@@ -1,0 +1,28 @@
+Species_1,Species_2,Spearman_rho,p_value
+Lentinus polychrous,Cupriavidus_u_s,1.0,6.6469e-64
+Lentinus polychrous,Stenotrophomonas acidaminiphila,1.0,6.6469e-64
+Lentinus polychrous,Xanthomonas campestris,0.987878788,9.30746e-08
+Lentinus polychrous,Phytobacter ursingii,0.987878788,9.30746e-08
+Lentinus polychrous,Pseudomonas alcaligenes,0.987878788,9.30746e-08
+Lentinus polychrous,Citrobacter_u_s,0.987878788,9.30746e-08
+Lentinus polychrous,Sphingobium yanoikuyae,0.987878788,9.30746e-08
+Lentinus polychrous,Sphingobium_u_s,0.987878788,9.30746e-08
+Lentinus polychrous,Evtepia gabavorous,0.987878788,9.30746e-08
+Lentinus polychrous,[Kluyvera] intestini,0.987878788,9.30746e-08
+Stenotrophomonas acidaminiphila,Cupriavidus_u_s,1.0,6.6469e-64
+Stenotrophomonas acidaminiphila,Pelomonas puraquae,0.987878788,9.30746e-08
+[Kluyvera] intestini,Stenotrophomonas acidaminiphila,0.987878788,9.30746e-08
+Evtepia gabavorous,Stenotrophomonas acidaminiphila,0.987878788,9.30746e-08
+Pseudomonas alcaligenes,Stenotrophomonas acidaminiphila,0.987878788,9.30746e-08
+Stenotrophomonas acidaminiphila,Dechlorosoma suillum,0.987878788,9.30746e-08
+Clostridiaceae_u_s,Stenotrophomonas acidaminiphila,0.987878788,9.30746e-08
+Stenotrophomonas acidaminiphila,Azospira_u_s,0.987878788,9.30746e-08
+Stenotrophomonas acidaminiphila,Xanthomonas campestris,0.987878788,9.30746e-08
+Xanthomonas campestris,Cupriavidus_u_s,0.987878788,9.30746e-08
+Pseudomonas alcaligenes,Cupriavidus_u_s,0.987878788,9.30746e-08
+[Kluyvera] intestini,Cupriavidus_u_s,0.987878788,9.30746e-08
+Metakosakonia_u_s,Cupriavidus_u_s,0.987878788,9.30746e-08
+Streptococcus thermophilus,Cupriavidus_u_s,0.987878788,9.30746e-08
+Phytobacter ursingii,Cupriavidus_u_s,0.987878788,9.30746e-08
+Pelomonas puraquae,Cupriavidus_u_s,0.987878788,9.30746e-08
+Cupriavidus_u_s,Cupriavidus pauculus,0.987878788,9.30746e-08
